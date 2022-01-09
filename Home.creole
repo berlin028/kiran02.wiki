@@ -1,0 +1,11 @@
+Welcome to the KLE-F2 ENGINEERING EPLORATION LAB
+
+Staff Incharge : Prof. Niranjan Pattar 
+
+ | Sr.no | Name | Branch | Address | Hobbies | Interested | Photo |
+ | 01. | Prajwal chinchani | Civil | Kavalpete oni saundatti | playing chess | Become a celebrity pets breeder |
+ | 02. | Mahadevi Patil | Chemical | Talap Dabal Dharbandora Goa | reading books, singing | art and design |
+ | 03. | Abhishek .A. Rathod | Civil | Makhanapur L.Tno. 2tq/dist Bijapur | playing Cricket | Car and Bike stunting |
+ | 04. | Kiran Haibatti | Mechanical | SRSL Factory Manoli tq: savadatti | Drawing and Playing guitar | Playing batminton and Bike riding |
+ | 05. | veeresh       | Civil |                                 |                           |                 |
+
